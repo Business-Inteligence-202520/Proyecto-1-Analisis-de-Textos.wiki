@@ -1,7 +1,7 @@
 # Indice
 1. Informe
 2. [Canva Metodología CRISP ML](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Canva-Metodologia-CRISP-ML)
-3. Resultados
+3. [Resultados](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Resultados)
 4. Trabajo en equipo
 5. Uso de inteligencia artificial
 6. Notebook Ejecutado
