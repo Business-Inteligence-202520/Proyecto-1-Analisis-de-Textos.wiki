@@ -1,5 +1,5 @@
 # Indice
-1. Informe
+1. [Informe](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Informe)
 2. [Canva Metodología CRISP ML](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Canva-Metodologia-CRISP-ML)
 3. [Resultados](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Resultados)
 4. [Trabajo en equipo](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Trabajo-en-equipo)
