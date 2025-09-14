@@ -3,6 +3,6 @@
 2. [Canva Metodología CRISP ML](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Canva-Metodologia-CRISP-ML)
 3. [Resultados](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Resultados)
 4. Trabajo en equipo (https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Trabajo-en-equipo)
-5. Uso de inteligencia artificial
+5. Uso de inteligencia artificial (https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/USO-DE-IA)
 6. [Notebook Ejecutado](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Notebook-Ejecutado)
 7. Video
