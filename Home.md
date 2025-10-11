@@ -11,5 +11,4 @@
 1. Informe
 2. [Trabajo en equipo](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Trabajo-en-equipo-%E2%80%90-E2)
 3. [Uso de Inteligencia Artificial](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Uso-de-IA-%E2%80%90-E2)
-4. Notebook Ejecutado
-5. Video
+4. Video
