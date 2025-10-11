@@ -22,7 +22,7 @@ Horas trabajadas: 15
 
 Calificación: 20
 
-Reuniónes trabajadas
+**Reuniónes trabajadas**
 
 Reunión inicial: en este reunión se leyó el enunciado y se realizó una lluvia de ideas para ver qué de qué manera íbamos a trabajar. Así mismo repartimos los roles del equipo y que algoritmo iba a trabajar cada uno.
 
