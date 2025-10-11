@@ -9,7 +9,7 @@
 7. [Video](https://youtu.be/eg18r_pnmf4?si=Wmf6Uvwyr5cCforT)
 # Etapa 2
 1. Informe
-2. Trabajo en equipo
+2. [Trabajo en equipo](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Trabajo-en-equipo-%E2%80%90-E2)
 3. Uso de Inteligencia Artificial
 4. Notebook Ejecutado
 5. Video
