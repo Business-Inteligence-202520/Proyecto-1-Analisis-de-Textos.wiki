@@ -1,13 +1,13 @@
-** Líder del proyecto: Mariana Pineda
+**Líder del proyecto: Mariana Pineda**
 Horas trabajadas: 35 
 Calificación: 40 
-** Ingeniero de datos: Joseph Linares **
+**Ingeniero de datos: Joseph Linares**
 Horas trabajadas: 30 
 Calificación: 40 
-** Ingeniero de software: Mariana Pineda **
+**Ingeniero de software: Mariana Pineda**
 Horas trabajadas: 35 
 Calificación: 40 
-** Ingeniero de software: Isaac Bermúdez **
+**Ingeniero de software: Isaac Bermúdez**
 Horas trabajadas: 15 
 Calificación: 20
 
