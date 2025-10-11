@@ -1,4 +1,5 @@
-# Indice
+# Etapa 1
+## Indice
 1. [Informe](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Informe)
 2. [Canva Metodología CRISP ML](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Canva-Metodologia-CRISP-ML)
 3. [Resultados](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Resultados)
@@ -6,3 +7,9 @@
 5. [Uso de inteligencia artificial](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/USO-DE-IA)
 6. [Notebook Ejecutado](https://github.com/Business-Inteligence-202520/Proyecto-1-Analisis-de-Textos/wiki/Notebook-Ejecutado)
 7. [Video](https://youtu.be/eg18r_pnmf4?si=Wmf6Uvwyr5cCforT)
+# Etapa 2
+1. Informe
+2. Trabajo en equipo
+3. Uso de Inteligencia Artificial
+4. Notebook Ejecutado
+5. Video
